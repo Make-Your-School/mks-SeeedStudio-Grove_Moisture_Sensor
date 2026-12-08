@@ -9,5 +9,5 @@ Der Sensor misst die Feuchtigkeit, z.B. von Blumenerde.
 ## Serieller Monitor
 
 - öffne den Seriellen Monitor
-- stelle die Geschwindigkeit auf 9600 ein
+- stelle die Geschwindigkeit auf 115200 ein
 - je feuchter, desto größer der Wert
