@@ -12,5 +12,10 @@ Der Sensor misst die Feuchtigkeit, z.B. von Blumenerde.
 
 - öffne den Seriellen Monitor
 - stelle die Geschwindigkeit auf 115200 ein
-- dort erscheint z.B. `Feuchtigkeit: 412`
+- dort erscheint z.B. `Feuchtigkeit:412`
 - je feuchter, desto größer der Wert
+
+## Serieller Plotter
+
+Du kannst die Werte auch als Kurve ansehen: schließe den Seriellen Monitor und öffne in der
+Arduino IDE unter _Werkzeuge_ den _Seriellen Plotter_ (Geschwindigkeit 115200).
