@@ -1,3 +1,5 @@
+// minimal Beispiel für den Feuchtigkeits Sensor.
+// für eine Anleitung schaue in die readme.md Datei.
 
 int sensorPin = A0;
 int sensorValue = 0;
