@@ -1,5 +1,6 @@
 // minimal Beispiel für den Feuchtigkeits Sensor.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-SeeedStudio-Grove_Moisture_Sensor
 
 // Pin, an dem der Sensor angeschlossen ist
 const int sensorPin = A0;
